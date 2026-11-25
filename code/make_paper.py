@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # folder th
 OUT = os.path.join(ROOT, "out")
 DATA = OUT + "/data"
 FIG = OUT + "/figures"
-PAPER_DATE = "December 3, 2026"
+PAPER_DATE = "November 30, 2026"
 
 runs = pd.read_csv(f"{DATA}/runs_raw.csv")
 summ = pd.read_csv(f"{DATA}/summary_by_condition.csv")
