@@ -13,7 +13,7 @@ from docx.enum.text import WD_LINE_SPACING
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # folder that contains code/ and out/
 OUT = os.path.join(ROOT, "out")
 CODE = os.path.join(ROOT, "code")
-LISTING_DATE = "November 30, 2026"
+LISTING_DATE = "December 2, 2026"
 MONO = "Courier New"
 SIZE = 9
 GAP_ABOVE = 4.0      # extra space (pt) between the code above and the text

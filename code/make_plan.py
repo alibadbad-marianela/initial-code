@@ -11,7 +11,7 @@ from docbuilder import *
 import experiments as E
 import algorithms as A
 
-PLAN_DATE = "November 30, 2026"
+PLAN_DATE = "December 2, 2026"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # folder that contains code/ and out/
 OUT = os.path.join(ROOT, "out")
 
